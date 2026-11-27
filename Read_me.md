@@ -23,6 +23,7 @@ Projet fait par Mathys Ribaltchenko et Adrien Bouchet (Info1-1-G1)
 
 
 =========== Fonctionnement =====================================
+<br>
 Pour faire fonctionner le projet :
 - cloner le projet
 - aller dans le dosier src

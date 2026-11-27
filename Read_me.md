@@ -22,3 +22,10 @@ Projet fait par Mathys Ribaltchenko et Adrien Bouchet (Info1-1-G1)
 	"src/particule".
 
 
+=========== Fonctionnement =====================================
+Pour faire fonctionner le projet :
+- cloner le projet
+- aller dans le dosier src
+- lancer dans le terminal la comande "go run ."
+- pour l'instant pour changer les fonctionnalités on dois modifier le fichier "config.json"
+
